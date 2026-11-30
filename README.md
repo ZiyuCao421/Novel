@@ -1,6 +1,6 @@
 # The Twin Realms | 双生境界
 
-**A fantasy novel project by Ziyu Cao.**
+**A fantasy novel project by ***.**
 
 《双生境界》是一部以双重世界、信息本体论、文明冲突与神性演化为核心的幻想小说。本仓库用于长期管理小说的世界观、人物、组织、叙事结构、研究资料与正文。
 
