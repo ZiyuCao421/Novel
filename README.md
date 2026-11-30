@@ -1,29 +1,49 @@
-# The Twin Realms | 双生境界
+# 《双生境界》项目库
 
-**A fantasy novel project by ***.**
+**作品英文名称：** The Twin Realms  
+**当前设定基线：** Story Bible V0.7  
+**最近整理日期：** 2026-11-30
 
-《双生境界》是一部以双重世界、信息本体论、文明冲突与神性演化为核心的幻想小说。本仓库用于长期管理小说的世界观、人物、组织、叙事结构、研究资料与正文。
+《双生境界》是一部以双重世界、信息本体论、文明冲突、意识与身份、生命及神性演化为核心的幻想长篇。本仓库用于长期管理作品的世界观、人物、组织、剧情结构、研究资料、创作规范与小说正文。
 
-> **Project title:** The Twin Realms  
-> **Chinese title:** 双生境界  
-> **Story Bible version:** V0.6
+## 一、语言规范与隐私原则
 
-## Repository structure
+### 语言规范
+
+**本仓库的所有可读内容统一使用中文。** 适用范围包括项目说明、世界观设定、人物档案、剧情大纲、研究笔记、创作规范及小说正文。
+
+作品正式英文名称、外文原典术语、必要的专有名词和技术标识可以保留原文，但应在首次出现时提供中文说明。现有目录与文件路径保留既有命名，以维持链接和仓库结构稳定；这不改变文档内容使用中文的要求。
+
+### 隐私原则
+
+本仓库只保存《双生境界》作品本身的内容，不建立作者个人档案，不收录作者真实姓名、年龄、兴趣爱好、联系方式、学校经历、工作履历、个人简历或其他私人身份资料。
+
+人物姓名、年龄、性格、经历和关系等信息，只有在明确属于虚构角色设定时，才作为小说内容保存；不得将作者个人资料混入人物档案或项目说明。
+
+## 二、作品核心设定
+
+- **双界：** 主世界与元世界共享更深层的信息结构，并受到动态平衡机制影响。
+- **信息子与讯息：** 信息子是虚构宇宙的底层基本信息粒子；讯息是人类能够观察和解读的内容。两者严格区分。
+- **主要篇章：** 学宫篇、脑界篇、界神篇。复仇环节位于脑界篇之后、界神篇之前，不另设为第四篇。
+- **核心人物：** 钱子臻／偏见灿、霖宫玺、夏之星、凛冬智、秋祺智等。
+- **主要组织：** 黎明协会、里黎明、井等。
+- **四位界神：** 元世界的引咎之剑、无主之冕；主世界的巽星子、戕龙一。
+- **叙事原则：** 生命树、逆火剑之路和炼金术四阶段作为隐性结构，遵循冰山理论，不在正文中平铺直叙。
+
+## 三、仓库结构
 
 ```text
 Novel/
 ├── README.md
 ├── 00-Project-Management/
-│   ├── PROJECT_STATUS.md
-│   ├── CHANGELOG.md
-│   └── WRITING_PRINCIPLES.md
 ├── 01-Story-Bible/
-│   ├── 00_Master_Outline_V0.6.md
+│   ├── 00_Master_Outline_V0.7.md
 │   ├── 01_Worldbuilding_Core.md
 │   ├── 02_Characters_and_Organisations.md
 │   ├── 03_Narrative_Structure.md
 │   ├── 04_Open_Issues_and_Story_Bugs.md
-│   └── 05_Terminology_Glossary.md
+│   ├── 05_Terminology_Glossary.md
+│   └── 06_中期上下文检查点_2026-11-30.md
 ├── 02-Plot-Development/
 │   ├── Academy_Arc/
 │   ├── Brain-in-a-Vat_Arc/
@@ -35,28 +55,38 @@ Novel/
 └── 06-Manuscript/
 ```
 
-*Directories outside Story Bible currently contain only placeholders and are reserved for future materials. The Revenge Arc is a development workspace between the Brain-in-a-Vat and World-God arcs; it is not a fourth main part of the novel.*
+除 Story Bible 外，其余目录用于后续专题化扩展。剧情开发目录按篇章或阶段拆分；复仇环节是脑界篇与界神篇之间的剧情阶段，不是第四篇。
 
-## Story Bible — V0.6
+## 四、Story Bible 文档索引
 
-The six baseline documents are stored in [01-Story-Bible/](./01-Story-Bible/):
+以下文档构成当前设定基线，作者明确确认的内容优先于旧稿、语音转写错误及助手推测。
 
-1. [Master Outline](./01-Story-Bible/00_Master_Outline_V0.6.md) — overall plot and current story canon.
-2. [Worldbuilding Core](./01-Story-Bible/01_Worldbuilding_Core.md) — the two worlds, information particles, the World Tree and the Dual-World Deadlock.
-3. [Characters and Organisations](./01-Story-Bible/02_Characters_and_Organisations.md) — character profiles, factions and relationships.
-4. [Narrative Structure](./01-Story-Bible/03_Narrative_Structure.md) — the three-part structure, Reverse Flaming Sword path, alchemical stages and iceberg-style storytelling.
-5. [Open Issues and Story Bugs](./01-Story-Bible/04_Open_Issues_and_Story_Bugs.md) — unresolved world rules, plot dependencies and continuity risks.
-6. [Terminology Glossary](./01-Story-Bible/05_Terminology_Glossary.md) — canonical names and terminology.
+1. [总体大纲 V0.7](./01-Story-Bible/00_Master_Outline_V0.7.md)：作品定位、核心主题、世界观、人物、三篇结构及最新设定补充。
+2. [世界观核心设定](./01-Story-Bible/01_Worldbuilding_Core.md)：双界、信息子、世界树、双界死局、岩典与星门。
+3. [人物与组织档案](./01-Story-Bible/02_Characters_and_Organisations.md)：核心人物、人物关系、黎明协会、里黎明及其他组织。
+4. [叙事结构与人物弧光](./01-Story-Bible/03_Narrative_Structure.md)：三篇结构、逆火剑之路、炼金术四阶段、人民史观与冰山式叙事。
+5. [未解决问题与主线风险](./01-Story-Bible/04_Open_Issues_and_Story_Bugs.md)：世界规则、人物因果、篇章结构和待细化事项。
+6. [术语与命名规范](./01-Story-Bible/05_Terminology_Glossary.md)：专有名词、人物姓名、组织名称及术语边界。
+7. [中期上下文检查点](./01-Story-Bible/06_中期上下文检查点_2026-11-30.md)：截至 2026-11-30 的阶段性创作上下文与后续衔接信息。
 
-## Canon and revision policy
+## 五、设定维护规则
 
-- Author-confirmed decisions take precedence over earlier drafts and transcription errors.
-- Unresolved ideas remain marked as open questions; they must not silently become established canon.
-- When a core decision changes, update the Master Outline and every affected reference document.
-- Keep the distinction between **信息子** (fundamental information particles in the fictional cosmology) and **讯息** (human-readable messages or records).
-- The three main parts are **学宫篇**, **脑界篇**, and **界神篇**. The revenge sequence takes place between the latter two and is not a fourth main part.
-- The Kabbalistic Tree, Reverse Flaming Sword path and four alchemical stages are underlying authorial structures. The manuscript should reveal them indirectly in keeping with the iceberg principle.
+1. 作者明确确认的设定优先于旧稿、语音转写错误和助手提出的建议。
+2. 未解决的问题必须标记为“待定”或“待细化”，不得悄然写成既定事实。
+3. 核心设定变更时，同步更新总体大纲及所有受影响的专题文档。
+4. 严格区分“信息子”与“讯息”。
+5. 统一使用“凛冬智”“秋祺智”“界神”“黎明协会”“里黎明”等已确认写法。
+6. 人物的表面目标、深层动机、选择和代价应通过剧情呈现，不以说明书方式替代人物塑造。
+7. 生命树、逆火剑之路和炼金术四阶段属于作者的隐性叙事架构；正文遵循冰山理论。
 
-## Current status
+## 六、当前开发重点
 
-V0.6 is a mid-project baseline, not a finished novel bible. The next development priority is to formalise the information-particle rules, the relationship between 岩典 and crossing, and the causal structure of the protagonist's first descent and later return.
+- 细化信息子局部总量守恒、个体时域唯一和信息链式爆炸的机制边界。
+- 明确岩典与星门的关系，以及钱子臻特殊穿越导致筛选漏检的因果链。
+- 深化夏之星、钱子臻与凛冬智之间的计划关系和事件责任链。
+- 设计凛冬智与秋祺智的师承、理念冲突及人物弧光。
+- 逐步落实人民史观、“传火”与“王冠”的叙事意象。
+
+---
+
+**维护说明：** 本仓库是持续演化中的创作资料库，不代表小说已经定稿。所有阶段性设定均以最新作者确认内容为准。
