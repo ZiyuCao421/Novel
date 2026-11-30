@@ -35,7 +35,7 @@ Novel/
 └── 06-Manuscript/
 ```
 
-*The folders shown without files are planned areas for future development. The Revenge Arc is a development workspace between the Brain-in-a-Vat and World-God arcs; it is not a fourth main part of the novel.*
+*Directories outside Story Bible currently contain only placeholders and are reserved for future materials. The Revenge Arc is a development workspace between the Brain-in-a-Vat and World-God arcs; it is not a fourth main part of the novel.*
 
 ## Story Bible — V0.6
 
